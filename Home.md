@@ -17,15 +17,15 @@
 
 ## 📑 Indice della Wiki
 
-* 🎮 [Funzionalità del Gioco](https://github.com/<utente>/<repo>/wiki/Funzionalita)
-* 🏗️ [Architettura e Package](https://github.com/<utente>/<repo>/wiki/Architettura)
-* 🔌 [Interfacce e Astrazioni](https://github.com/<utente>/<repo>/wiki/Interfacce-Astrazioni)
-* 🧩 [Principi SOLID applicati](https://github.com/<utente>/<repo>/wiki/Principi-SOLID)
-* 💾 [Persistenza dei Dati (JSON & Gson)](https://github.com/<utente>/<repo>/wiki/Persistenza-Dati)
-* 🖥️ [Interfaccia Grafica (JavaFX)](https://github.com/<utente>/<repo>/wiki/Interfaccia-Grafica)
-* 🔄 [Estendibilità del Sistema e Miglioramenti Futuri](https://github.com/<utente>/<repo>/wiki/Estendibilita)
-* 🤖 [Uso dell'Intelligenza Artificiale](https://github.com/<utente>/<repo>/wiki/Uso-AI)
-* 📚 [Strumenti e Metodologie](https://github.com/<utente>/<repo>/wiki/Strumenti-Metodologie)
+* 🎮 [Funzionalità del Gioco](https://github.com/<TheB0am>/<repo>/wiki/Funzionalita)
+* 🏗️ [Architettura e Package](https://github.com/<TheB0am>/<repo>/wiki/Architettura)
+* 🔌 [Interfacce e Astrazioni](https://github.com/<TheB0am>/<repo>/wiki/Interfacce-Astrazioni)
+* 🧩 [Principi SOLID applicati](https://github.com/<TheB0am>/<repo>/wiki/Principi-SOLID)
+* 💾 [Persistenza dei Dati (JSON & Gson)](https://github.com/<TheB0am>/<repo>/wiki/Persistenza-Dati)
+* 🖥️ [Interfaccia Grafica (JavaFX)](https://github.com/<TheB0am>/<repo>/wiki/Interfaccia-Grafica)
+* 🔄 [Estendibilità del Sistema e Miglioramenti Futuri](https://github.com/<TheB0am>/<repo>/wiki/Estendibilita)
+* 🤖 [Uso dell'Intelligenza Artificiale](https://github.com/<TheB0am>/<repo>/wiki/Uso-AI)
+* 📚 [Strumenti e Metodologie](https://github.com/<TheB0am>/<repo>/wiki/Strumenti-Metodologie)
 
 ## 🚀 Avvio rapido
 
