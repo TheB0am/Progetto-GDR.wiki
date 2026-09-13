@@ -17,7 +17,7 @@
 
 ## 📑 Indice della Wiki
 
-* 🎮 [Funzionalità del Gioco](https://github.com/<TheB0am>/<repo>/wiki/Funzionalita)
+* 🎮 [Funzionalità del Gioco](https://github.com/<TheB0am>/<Funzionalità_del_Gioco>/wiki/Funzionalita)
 * 🏗️ [Architettura e Package](https://github.com/<TheB0am>/<repo>/wiki/Architettura)
 * 🔌 [Interfacce e Astrazioni](https://github.com/<TheB0am>/<repo>/wiki/Interfacce-Astrazioni)
 * 🧩 [Principi SOLID applicati](https://github.com/<TheB0am>/<repo>/wiki/Principi-SOLID)
