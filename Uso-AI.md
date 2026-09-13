@@ -1,7 +1,6 @@
 # 🤖 Uso dell'Intelligenza Artificiale
 
-Durante la realizzazione del progetto è stato utilizzato **Claude
-(Anthropic)** come assistente di programmazione. Il suo contributo si è
+Durante la realizzazione del progetto è stato utilizzato **Claude** come assistente di programmazione. Il suo contributo si è
 concentrato principalmente su:
 
 ## Discussione di scelte progettuali
@@ -31,14 +30,10 @@ concentrato principalmente su:
 * Suggerimenti di bilanciamento del gameplay, con analisi numerica delle
   formule di danno e riduzione
 
-## Documentazione
-
-* Commenti esplicativi nel codice e JavaDoc sui metodi principali
-* Il `README.md` del progetto e questa stessa wiki
 
 ## Cosa è stato fatto dall'autore
 
-La scrittura, l'integrazione, il testing e le decisioni finali su ogni
+La scrittura, l'integrazione e le decisioni finali su ogni
 modifica proposta sono stati svolti dall'autore del progetto. L'assistente
 ha suggerito e implementato codice su richiesta esplicita, ma ogni
 correzione è stata rivista, testata e — quando necessario — corretta
