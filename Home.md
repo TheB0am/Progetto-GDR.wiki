@@ -17,23 +17,23 @@
 
 ## 📑 Indice della Wiki
 
-* 🎮 [Funzionalità del Gioco](https://github.com/<TheB0am>/<Funzionalità_del_Gioco>/wiki/Funzionalita)
-* 🏗️ [Architettura e Package](https://github.com/<TheB0am>/<repo>/wiki/Architettura)
-* 🔌 [Interfacce e Astrazioni](https://github.com/<TheB0am>/<repo>/wiki/Interfacce-Astrazioni)
-* 🧩 [Principi SOLID applicati](https://github.com/<TheB0am>/<repo>/wiki/Principi-SOLID)
-* 💾 [Persistenza dei Dati (JSON & Gson)](https://github.com/<TheB0am>/<repo>/wiki/Persistenza-Dati)
-* 🖥️ [Interfaccia Grafica (JavaFX)](https://github.com/<TheB0am>/<repo>/wiki/Interfaccia-Grafica)
-* 🔄 [Estendibilità del Sistema e Miglioramenti Futuri](https://github.com/<TheB0am>/<repo>/wiki/Estendibilita)
-* 🤖 [Uso dell'Intelligenza Artificiale](https://github.com/<TheB0am>/<repo>/wiki/Uso-AI)
-* 📚 [Strumenti e Metodologie](https://github.com/<TheB0am>/<repo>/wiki/Strumenti-Metodologie)
+* 🎮 [Funzionalità del Gioco](https://github.com/TheB0am/Progetto-GDR/wiki/Funzionalita)
+* 🏗️ [Architettura e Package](https://github.com/TheB0am/Progetto-GDR/wiki/Architettura)
+* 🔌 [Interfacce e Astrazioni](https://github.com/TheB0am/Progetto-GDR/wiki/Interfacce-Astrazioni)
+* 🧩 [Principi SOLID applicati](https://github.com/TheB0am/Progetto-GDR/wiki/Principi-SOLID)
+* 💾 [Persistenza dei Dati (JSON & Gson)](https://github.com/TheB0am/Progetto-GDR/wiki/Persistenza-Dati)
+* 🖥️ [Interfaccia Grafica (JavaFX)](https://github.com/TheB0am/Progetto-GDR/wiki/Interfaccia-Grafica)
+* 🔄 [Estendibilità del Sistema e Miglioramenti Futuri](https://github.com/TheB0am/Progetto-GDR/wiki/Estendibilita)
+* 🤖 [Uso dell'Intelligenza Artificiale](https://github.com/TheB0am/Progetto-GDR/wiki/Uso-AI)
+* 📚 [Strumenti e Metodologie](https://github.com/TheB0am/Progetto-GDR/wiki/Strumenti-Metodologie)
 
 ## 🚀 Avvio rapido
 
 Per testare il gioco localmente, esegui i seguenti comandi nel tuo terminale:
 
 ```
-git clone https://github.com/<utente>/<repo>.git
-cd <repo>
+git clone https://github.com/TheB0am/Progetto-GDR.git
+cd Progetto-GDR
 ./gradlew build
 ./gradlew run
 ```
